@@ -5,7 +5,6 @@ const ALTERNATIVAS_VALIDAS = ["A", "B", "C", "D", "E"];
 const TAMANHO_MAX_PERGUNTA = 500;
 const TAMANHO_MAX_ALTERNATIVA = 250;
 
-// Garante que o ID vindo da URL seja um inteiro positivo válido (evita NaN/overflow no PostgreSQL)
 function parseIdPositivo(valor) {
   const id = Number(valor);
   if (!Number.isSafeInteger(id) || id <= 0 || id > 2147483647) {

@@ -14,7 +14,6 @@ const EventoModel = {
       );
       const evento = eventoRes.rows[0];
 
-      // O criador já entra automaticamente como participante do grupo
       await client.query(
         `INSERT INTO evento_participantes (evento_id, usuario_id)
          VALUES ($1, $2)

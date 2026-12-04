@@ -19,6 +19,8 @@ const resgatesRoutes = require('./src/routes/resgatesRouter');
 const saldoRoutes = require('./src/routes/saldoRouter');
 const dashboardRoutes = require('./src/routes/dashboardRoutes');
 const eventoRoutes = require('./src/routes/eventoRoutes');
+const openApi = require('./src/docs/openApi');
+const swagger = require('swagger-ui-express')
 const { rotaNaoEncontrada, tratarErros } = require('./src/middlewares/tratarErros');
 
 const origensPermitidas = (
@@ -42,6 +44,7 @@ server.use(
 );
 
 server.use(express.json());
+server.use('/docs', swagger.serve, swagger.setup(openApi))
 server.use(validarContentType);
 server.use(logger);
 
