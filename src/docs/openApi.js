@@ -17,7 +17,8 @@ module.exports = {
         description: 'API do sistema SENAIgo'
     },
     servers: [
-        { url: 'http://localhost:3000', description: 'Servidor Local' }
+        { url: 'http://localhost:3000', description: 'Servidor Local' },
+        {url: 'https://api-senaigo-dev.vercel.app', description: 'Servidor Dev produção'}
     ],
     components: {
         securitySchemes: {
